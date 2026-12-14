@@ -1,0 +1,8 @@
+{
+  "name": "LeoMatch",
+  "description": "Web mini app dating match untuk menemukan kecocokan, bertukar suka, dan mengobrol langsung.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
